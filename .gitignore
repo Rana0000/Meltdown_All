@@ -3,6 +3,5 @@ kaslr
 *.o
 *.a
 *.so
-results/
-embench-iot/
 cat.jpg
+results/
