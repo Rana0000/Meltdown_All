@@ -1,0 +1,8 @@
+meltdown_all
+kaslr
+*.o
+*.a
+*.so
+results/
+embench-iot/
+cat.jpg
